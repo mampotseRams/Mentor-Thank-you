@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe6f0, #e6f0ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Section wrapper */
+.thank-you-section {
+  padding: 40px;
+}
+
+/* Card styling */
+.card {
+  background: white;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 2px solid #ffd6e7;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.card h2 {
+  color: #ff4d88;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.card p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+/* Intro & closing emphasis */
+.intro {
+  font-weight: 500;
+}
+
+.closing {
+  font-weight: 600;
+  color: #d63384;
+  margin-top: 10px;
+}
+
+/* Signature */
+.signature {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #6c63ff;
+}
+
+/* Soft animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
